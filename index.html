@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanmayi Cloud Kitchen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h2>Khamamm-Cloud Kitchen</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Fresh Food Delivered Fast</h1>
+    <p>Order your favorite meals online.</p>
+    <button onclick="orderNow()">Order Now</button>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="menu-container">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="">
+            <h3>Burger</h3>
+            <p>$8</p>
+            <button onclick="addToCart('Burger')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="">
+            <h3>Pizza</h3>
+            <p>$12</p>
+            <button onclick="addToCart('Pizza')">Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=400" alt="">
+            <h3>Pasta</h3>
+            <p>$10</p>
+            <button onclick="addToCart('Pasta')">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+        We are a modern cloud kitchen serving fresh and delicious food with
+        quick delivery.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form id="contactForm">
+
+        <input type="text"
+        placeholder="Your Name"
+        required>
+
+        <input type="email"
+        placeholder="Email"
+        required>
+
+        <textarea
+        placeholder="Message"
+        required></textarea>
+
+        <button type="submit">Send</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Cloud Kitchen. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
